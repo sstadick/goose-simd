@@ -4,7 +4,7 @@ Compare 16 or 32 bytes at a time in [Goose](https://github.com/aardappel/goose),
 combine the results as masks, find matching positions, expand packed nibbles,
 and compute unsigned integer prefix sums and masked lane expansion.
 
-**[API reference and examples](API.md)** · [Releases](https://github.com/sstadick/goose-simd/releases)
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-simd/) · [API reference](https://sstadick.github.io/gooseverse/goose-simd/api/)** · [Releases](https://github.com/sstadick/goose-simd/releases)
 
 **This is an experimental placeholder and will be replaced with a different
 implementation.** Do not rely on stable types, layout, or API compatibility.
