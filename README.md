@@ -120,8 +120,8 @@ kernel's independent runtime dispatch.
 
 ## Choose a compiler and target
 
-CI pins [Goose `1838de45b882`](https://github.com/aardappel/goose/commit/1838de45b8823cac6c3e02a431f0134012212d39)
-(`goose v2026.4-86-g1838de4`, runtime `68cc5acec0ef`) for the TinyCC
+CI pins [Goose `052dc6ff8d74`](https://github.com/aardappel/goose/commit/052dc6ff8d749decc0346ee1bb73dc2772385115)
+(`goose v2026.6`, runtime `7dae532b125a`) for the TinyCC
 and Clang checks below.
 
 This compiler checks the code executed by `checkfree` callers, without requiring
